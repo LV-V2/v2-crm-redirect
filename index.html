@@ -5,7 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
     <title>V2 CRM</title>
-    <meta http-equiv="refresh" content="0; url=https://script.google.com/a/macros/v2recruitment.com.au/s/AKfycbz67MyW_9jggi7uCBRBe9U0GUPRnyHugVnLkE1cPyOY4O2tA5Zh_3Je8DynuzS6nemN/exec">
+    <script>
+      // Keep the ?open= deep link (for example ?open=tasks or ?open=b/B-0001) and the #, and leave Google's frame.
+      var target = 'https://script.google.com/a/macros/v2recruitment.com.au/s/AKfycbz67MyW_9jggi7uCBRBe9U0GUPRnyHugVnLkE1cPyOY4O2tA5Zh_3Je8DynuzS6nemN/exec';
+      var q = location.search;
+      window.location.replace(target + (q ? (target.indexOf('?') < 0 ? q : '&' + q.slice(1)) : '') + location.hash);
+    </script>
+    <!-- Only without JavaScript: goes to the bare address. -->
+    <noscript><meta http-equiv="refresh" content="0; url=https://script.google.com/a/macros/v2recruitment.com.au/s/AKfycbz67MyW_9jggi7uCBRBe9U0GUPRnyHugVnLkE1cPyOY4O2tA5Zh_3Je8DynuzS6nemN/exec"></noscript>
     <style>
       body { font-family: Inter, Arial, sans-serif; background: #F4F1EC; color: #19334A; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; }
       p { font-size: 1.1rem; }
@@ -14,6 +21,5 @@
   </head>
   <body>
     <p>Taking you to V2 CRM. <a href="https://script.google.com/a/macros/v2recruitment.com.au/s/AKfycbz67MyW_9jggi7uCBRBe9U0GUPRnyHugVnLkE1cPyOY4O2tA5Zh_3Je8DynuzS6nemN/exec">Open it now</a></p>
-    <script>location.replace("https://script.google.com/a/macros/v2recruitment.com.au/s/AKfycbz67MyW_9jggi7uCBRBe9U0GUPRnyHugVnLkE1cPyOY4O2tA5Zh_3Je8DynuzS6nemN/exec");</script>
   </body>
 </html>
